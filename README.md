@@ -18,6 +18,9 @@
 - 💻 I build web apps and JavaScript/TypeScript projects
 - 🌱 Exploring modern frontend and full-stack development
 - 🧩 I enjoy turning ideas into useful projects
+- 📫 How to reach me: [rajasahukbl@gmail.com](mailto:rajasahukbl@gmail.com)
+- 📄 Know about my experiences: [LinkedIn](https://www.linkedin.com/in/rajasahu-1b59071b1/)
+- ⚡ Fun fact: I am funny 😅
 
 ## Featured projects
 
@@ -28,6 +31,11 @@
 | [JobPortal](https://github.com/arpitasah00/JobPortal) | A job portal web application |
 | [TradeWell](https://github.com/arpitasah00/TradeWell) | A stock trading platform |
 | [Vedic Astro](https://github.com/arpitasah00/vedic_astro_npm) | TypeScript library for Vedic astrology calculations |
+
+## Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajasahu-1b59071b1/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/arpita.2k/)
 
 ## Languages and tools
 
