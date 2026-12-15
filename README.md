@@ -18,7 +18,7 @@
 - 💻 I build web apps and JavaScript/TypeScript projects
 - 🌱 Exploring modern frontend and full-stack development
 - 🧩 I enjoy turning ideas into useful projects
-- 📫 How to reach me: [rajasahukbl@gmail.com](mailto:arpita.sahoo2k5@gmail.com)
+- 📫 How to reach me: [arpita.sahoo2k5@gmail.com](mailto:arpita.sahoo2k5@gmail.com)
 - 📄 Know about my experiences: [LinkedIn](https://www.linkedin.com/in/arpita-sahoo-41a16129a/)
 
 ## Featured projects
@@ -33,7 +33,7 @@
 
 ## Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajasahu-1b59071b1/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arpita-sahoo-41a16129a/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/arpita.2k/)
 
 ## Languages and tools
