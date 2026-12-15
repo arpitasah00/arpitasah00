@@ -4,7 +4,6 @@
 
 ### Hi, I'm Arpita 👋
 **The truth is written in code.** ✨
-
 [![GitHub](https://img.shields.io/badge/GitHub-arpitasah00-181717?style=for-the-badge&logo=github)](https://github.com/arpitasah00)
 
 </div>
@@ -18,9 +17,8 @@
 - 💻 I build web apps and JavaScript/TypeScript projects
 - 🌱 Exploring modern frontend and full-stack development
 - 🧩 I enjoy turning ideas into useful projects
-- 📫 How to reach me: [rajasahukbl@gmail.com](mailto:rajasahukbl@gmail.com)
-- 📄 Know about my experiences: [LinkedIn](https://www.linkedin.com/in/rajasahu-1b59071b1/)
-- ⚡ Fun fact: I am funny 😅
+- 📫 How to reach me: [rajasahukbl@gmail.com](mailto:arpita.sahoo2k5@gmail.com)
+- 📄 Know about my experiences: [LinkedIn](https://www.linkedin.com/in/arpita-sahoo-41a16129a/)
 
 ## Featured projects
 
